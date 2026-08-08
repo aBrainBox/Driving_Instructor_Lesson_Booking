@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DriveWise | Professional Driving Instruction & License Prep</title>
+    <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap & Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-xl fixed-top">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                <img src="assets/images/logo.svg" alt="DriveWise Logo" style="height: 32px; width: auto; object-fit: contain;">
+                <span>DriveWise</span>
+            </a>
+
+            <button class="navbar-toggler shadow-none border-0" type="button" data-bs-toggle="offcanvas"
+                data-bs-target="#offcanvasNavbar">
+                <span class="bi bi-list fs-1 text-primary"></span>
+            </button>
+
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasNavbar">
+                <div class="offcanvas-header border-bottom">
+                    <h5 class="offcanvas-title text-primary"><i class="bi bi-steering me-2"></i>Menu</h5>
+                    <button type="button" class="btn-close shadow-none" data-bs-dismiss="offcanvas"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active d-inline-flex align-items-center" href="#" role="button"
+                                data-bs-toggle="dropdown" aria-expanded="false">
+                                Home <i class="bi bi-chevron-down ms-1"
+                                    style="font-size: 0.75rem; transform: translateY(1px);"></i>
+                            </a>
+                            <ul class="dropdown-menu border-0 shadow-lg rounded-4 overflow-hidden">
+                                <li><a class="dropdown-item py-2" href="index.html">Home</a></li>
+                                <li><a class="dropdown-item py-2" href="home-2.html">Home 2</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="pricing.html">Pricing</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" id="rtl-toggle"><i class="bi bi-arrow-left-right"></i></a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" id="theme-toggle">
+                                <i class="bi bi-sun"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="dashboard.html">
+                                <i class="bi bi-grid-3x3-gap-fill"></i>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="login.html">Login</a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+
+        </div>
+    </nav>
+
+    <!-- Alternative Hero -->
+    <section class="hero-2">
+        <div class="ethereal-blur"></div>
+        <div class="moonlight-glow"></div>
+        <!-- Dream Bubbles -->
+        <div class="dream-bubble" style="left: 10%; width: 4px; height: 4px; --d: 15s;"></div>
+        <div class="dream-bubble" style="left: 30%; width: 6px; height: 6px; --d: 20s; animation-delay: -5s;"></div>
+        <div class="dream-bubble" style="left: 50%; width: 3px; height: 3px; --d: 18s; animation-delay: -2s;"></div>
+        <div class="dream-bubble" style="left: 70%; width: 5px; height: 5px; --d: 25s; animation-delay: -10s;"></div>
+        <div class="dream-bubble" style="left: 90%; width: 4px; height: 4px; --d: 22s; animation-delay: -15s;"></div>
+
+        <div class="container position-relative z-1 text-center">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 animate-on-scroll">
+                    <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-4">Empowering
+                        Students</span>
+                    <h1 class="display-3 fw-bold mb-4">You Can Master Driving with Confidence</h1>
+                    <p class="lead text-gray mb-5">Join thousands of families who found their way back to road safety
+                        using our science-backed and gentle methods.</p>
+                    <div class="hero-actions d-flex flex-wrap justify-content-center gap-3">
+                        <button class="btn btn-primary btn-lg pulse-btn">Book Intake Lesson</button>
+                        <button class="btn btn-outline btn-lg">Watch Success Stories</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Holistic Approach (Redesigned) -->
+    <section class="holistic-section py-10 position-relative overflow-hidden bg-white">
+        <!-- Floating shapes for depth -->
+        <div class="glow-pulse"
+            style="background: var(--tertiary-color); width: 400px; height: 400px; position: absolute; top: -100px; right: -100px; opacity: 0.1; border-radius: 50%;">
+        </div>
+
+        <div class="container position-relative z-1">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-6">
+                    <div class="pe-lg-5">
+                        <div class="animate-on-scroll mb-4">
+                            <span class="badge bg-tertiary-subtle text-tertiary rounded-pill px-3 py-2 mb-3">Our
+                                Philosophy</span>
+                            <h2 class="display-5 fw-bold mb-4">A Holistic Approach <br><span class="text-tertiary">to
+                                    Road Confidence</span></h2>
+                        </div>
+                        <p class="text-gray lead mb-5 animate-on-scroll" style="animation-delay: 0.1s;">We believe safe
+                            driving
+                            is about building a complete skillset. Our curriculum focuses on vehicle control, traffic
+                            laws,
+                            defensive awareness, and confidence.</p>
+
+                        <div class="holistic-checklist">
+                            <div class="d-flex align-items-center gap-4 mb-4 animate-on-scroll stagger-item"
+                                style="animation-delay: 0.2s;">
+                                <div class="icon-circle bg-success text-white">
+                                    <i class="bi bi-check-lg"></i>
+                                </div>
+                                <span class="fs-5 fw-medium">No high-stress teaching style</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-4 mb-4 animate-on-scroll stagger-item"
+                                style="animation-delay: 0.3s;">
+                                <div class="icon-circle bg-success text-white">
+                                    <i class="bi bi-check-lg"></i>
+                                </div>
+                                <span class="fs-5 fw-medium">Accredited driving safety standards</span>
+                            </div>
+                            <div class="d-flex align-items-center gap-4 animate-on-scroll stagger-item"
+                                style="animation-delay: 0.4s;">
+                                <div class="icon-circle bg-success text-white">
+                                    <i class="bi bi-check-lg"></i>
+                                </div>
+                                <span class="fs-5 fw-medium">One-on-one expert guidance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="holistic-img-frame animate-on-scroll slide-in-right">
+                        <div class="decorative-border"></div>
+                        <img src="https://images.unsplash.com/photo-1506015391300-4802dc74de2e?auto=format&fit=crop&q=80&w=600"
+                            alt="Driving Lesson" class="img-fluid holistic-img shadow-2xl">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Unique Driving Progress Milestones Section -->
+    <section class="milestones-section overflow-hidden">
+        <div class="container">
+            <div class="row mb-5 justify-content-center text-center">
+                <div class="col-lg-7 animate-on-scroll">
+                    <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-3">Your Journey</span>
+                    <h2 class="display-5 fw-bold mb-4">The Roadmap to Your Driver's License</h2>
+                    <p class="lead text-gray">We don't just give you a plan; we guide you through every milestone of
+                        your journey to a driver's license.</p>
+                </div>
+            </div>
+
+            <div class="row g-4 position-relative">
+                <!-- SVG Path Decoration -->
+                <svg class="position-absolute d-none d-lg-block" width="100%" height="200"
+                    style="top: 50%; left: 0; z-index: 0; opacity: 0.1;">
+                    <path d="M0,100 C200,100 400,0 600,100 C800,200 1000,100 1200,100" stroke="var(--primary-color)"
+                        stroke-width="2" fill="none" class="journey-path" />
+                </svg>
+
+                <div class="col-lg-4 animate-on-scroll">
+                    <div class="milestone-card shadow-sm">
+                        <div class="milestone-number">1</div>
+                        <div class="milestone-icon fs-2 text-primary">
+                            <i class="bi bi-search"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Discovery Phase</h4>
+                        <p class="text-gray mb-0">We assess your behind-the-wheel starting skills to map out custom
+                            training focus areas.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="milestone-card shadow-sm">
+                        <div class="milestone-number">2</div>
+                        <div class="milestone-icon fs-2 text-primary">
+                            <i class="bi bi-magic"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">The Transformation</h4>
+                        <p class="text-gray mb-0">Complete real-world driving practice covering parallel parking,
+                            highway entry, and steering.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 animate-on-scroll" style="animation-delay: 0.4s;">
+                    <div class="milestone-card shadow-sm">
+                        <div class="milestone-number">3</div>
+                        <div class="milestone-icon fs-2 text-primary">
+                            <i class="bi bi-speedometer"></i>
+                        </div>
+                        <h4 class="fw-bold mb-3">Road Test Preparation</h4>
+                        <p class="text-gray mb-0">Simulate the actual behind-the-wheel exam under real test conditions
+                            to ensure readiness.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unique Features Section -->
+    <section class="py-8 bg-gradient-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 animate-on-scroll">
+                    <div class="text-center mb-5">
+                        <div class="d-inline-block bg-primary text-white rounded-circle p-3 mb-4">
+                            <i class="bi bi-speedometer display-4"></i>
+                        </div>
+                        <h2 class="display-5 fw-bold mb-4">Why Choose DriveWise</h2>
+                        <p class="lead text-gray">Discover the unique features that make our driving training school
+                            stand out from the rest.</p>
+                    </div>
+
+                    <div class="row g-5">
+                        <div class="col-md-6 animate-on-scroll" style="animation-delay: 0.1s;">
+                            <div class="card border-0 bg-white rounded-4 p-4 h-100 shadow-sm hover-up">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-tertiary-subtle rounded-circle p-3 me-3">
+                                        <i class="bi bi-shield-check text-tertiary fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold mb-0">Expert Guidance</h5>
+                                </div>
+                                <p class="text-gray mb-0">Our certified driving instructors provide patient,
+                                    safety-focused coaching customized to your learning pace.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 animate-on-scroll" style="animation-delay: 0.2s;">
+                            <div class="card border-0 bg-white rounded-4 p-4 h-100 shadow-sm hover-up">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-primary-subtle rounded-circle p-3 me-3">
+                                        <i class="bi bi-clock-history text-primary fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold mb-0">Dual-Control Support</h5>
+                                </div>
+                                <p class="text-gray mb-0">Easily book driving slots online, log practice hours, and
+                                    track progress on your dashboard.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 animate-on-scroll" style="animation-delay: 0.3s;">
+                            <div class="card border-0 bg-white rounded-4 p-4 h-100 shadow-sm hover-up">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-success-subtle rounded-circle p-3 me-3">
+                                        <i class="bi bi-heart-fill text-success fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold mb-0">Gentle Approach</h5>
+                                </div>
+                                <p class="text-gray mb-0">We prioritize learner safety and build defensive road
+                                    awareness through every lesson.</p>
+                            </div>
+                        </div>
+                        <div class="col-md-6 animate-on-scroll" style="animation-delay: 0.4s;">
+                            <div class="card border-0 bg-white rounded-4 p-4 h-100 shadow-sm hover-up">
+                                <div class="d-flex align-items-center mb-3">
+                                    <div class="bg-warning-subtle rounded-circle p-3 me-3">
+                                        <i class="bi bi-graph-up text-warning fs-4"></i>
+                                    </div>
+                                    <h5 class="fw-bold mb-0">Proven Results</h5>
+                                </div>
+                                <p class="text-gray mb-0">Join hundreds of local students who passed their road test on
+                                    the first try.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. Tailored Packages (Unique Scroll Section) -->
+    <section class="py-8 section">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <div>
+                    <span class="badge bg-tertiary-subtle text-tertiary rounded-pill px-3 py-2 mb-3">Professional
+                        Support</span>
+                    <h2 class="display-5 fw-bold mb-0">Road Confidence Support Packages</h2>
+                </div>
+            </div>
+
+            <div class="package-scroll-container animate-on-scroll">
+                <div class="package-card component">
+                    <div class="mb-4 overflow-hidden rounded-4" style="height: 160px;">
+                        <img src="assets/images/begein.jfif" alt="Starter Practice Course"
+                            class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <h4 class="fw-bold mb-3">Starter Practice Course</h4>
+                    <p class="text-gray mb-4">Core driving controls and parking foundations. Perfect for nervous
+                        beginners.
+                    </p>
+                    <hr class="my-4 opacity-10">
+                    <p class="fw-bold text-primary fs-4">$149 <span class="fs-6 text-gray fw-normal">/ package</span>
+                    </p>
+                    <a href="pricing.html" class="btn btn-primary w-100 rounded-pill">View Details</a>
+                </div>
+                <div class="package-card component" style="border: 2px solid var(--primary-color);">
+                    <div class="mb-4 overflow-hidden rounded-4" style="height: 160px;">
+                        <img src="assets/images/night.jfif" alt="Defensive Driving Course"
+                            class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <h4 class="fw-bold mb-3">Defensive Driving Course</h4>
+                    <p class="text-gray mb-4">Advanced collision avoidance, highway navigation, and hazard safety
+                        training.</p>
+                    <hr class="my-4 opacity-10">
+                    <p class="fw-bold text-primary fs-4">$249 <span class="fs-6 text-gray fw-normal">/ package</span>
+                    </p>
+                    <a href="pricing.html" class="btn btn-primary w-100 rounded-pill">View Details</a>
+                </div>
+                <div class="package-card component">
+                    <div class="mb-4 overflow-hidden rounded-4" style="height: 160px;">
+                        <img src="assets/images/road.jfif" alt="Road-Test Intensive Course"
+                            class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <h4 class="fw-bold mb-3">Road-Test Intensive Course</h4>
+                    <p class="text-gray mb-4">Targeted highway navigation, parallel parking, and driving test mock runs.
+                    </p>
+                    <hr class="my-4 opacity-10">
+                    <p class="fw-bold text-primary fs-4">$349 <span class="fs-6 text-gray fw-normal">/ package</span>
+                    </p>
+                    <a href="pricing.html" class="btn btn-primary w-100 rounded-pill">View Details</a>
+                </div>
+                <div class="package-card component">
+                    <div class="mb-4 overflow-hidden rounded-4" style="height: 160px;">
+                        <img src="assets/images/mock.jfif" alt="Pro Comprehensive Course"
+                            class="w-100 h-100 object-fit-cover">
+                    </div>
+                    <h4 class="fw-bold mb-3">Pro Comprehensive Course</h4>
+                    <p class="text-gray mb-4">Complete driving safety program with priority scheduling and test-day car
+                        rental.</p>
+                    <hr class="my-4 opacity-10">
+                    <p class="fw-bold text-primary fs-4">$499 <span class="fs-6 text-gray fw-normal">/ package</span>
+                    </p>
+                    <a href="pricing.html" class="btn btn-primary w-100 rounded-pill">View Details</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. The Science of Road Confidence (Split-Screen Section) -->
+    <section class="container section">
+        <div class="split-content animate-on-scroll shadow-2xl">
+            <div class="split-half component position-relative">
+                <div class="position-absolute top-0 end-0 p-5 mt-4 me-4">
+                    <i class="bi bi-activity text-primary opacity-10" style="font-size: 10rem;"></i>
+                </div>
+                <div class="position-relative z-1">
+                    <span class="text-primary fw-bold mb-3 d-block">01 Vehicles</span>
+                    <h3 class="display-6 fw-bold mb-4">Understanding Dual-Control Vehicles</h3>
+                    <p class="text-gray mb-5">We train using modern safety-rated cars equipped with secondary instructor
+                        brakes and gas controls for complete driving override safety.</p>
+
+                    <ul class="list-unstyled mb-0">
+                        <li class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-dot text-primary fs-3"></i>
+                            Highly safety-rated hatchbacks</li>
+                        <li class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-dot text-primary fs-3"></i>
+                            Dual-control safety pedals</li>
+                        <li class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-dot text-primary fs-3"></i>
+                            Panic-reduction coaching styles</li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3 text-primary mt-5 fw-bold">
+                        <i class="bi bi-patch-check"></i> <span>Approved Driving Standards</span>
+                    </div>
+                </div>
+            </div>
+            <div class="split-half" style="background: var(--primary-color); color: white; position: relative;">
+                <div class="position-absolute bottom-0 start-0 p-5 mb-4 ms-4">
+                    <i class="bi bi-steering text-white-50 opacity-10" style="font-size: 10rem;"></i>
+                </div>
+                <div class="position-relative z-1">
+                    <span class="text-white-50 fw-bold mb-3 d-block">02 Control</span>
+                    <h3 class="display-6 fw-bold mb-4">The Ideal Cabin Ergonomics</h3>
+                    <p class="text-white-50 mb-5">Seating adjustment, 360-degree mirror views, and safety belt alignment
+                        play a critical role in driver comfort and highway visibility.</p>
+
+                    <ul class="list-unstyled mb-0 text-white-50">
+                        <li class="mb-3 d-flex align-items-center gap-3"><i class="bi bi-sun text-white-50 fs-5"></i>
+                            360-degree blind spot scanning</li>
+                        <li class="mb-3 d-flex align-items-center gap-3"><i
+                                class="bi bi-thermometer-half text-white-50 fs-5"></i> Proper posture & grip settings
+                        </li>
+                        <li class="mb-3 d-flex align-items-center gap-3"><i
+                                class="bi bi-volume-up text-white-50 fs-5"></i> Safe gauge & safety warning controls
+                        </li>
+                    </ul>
+                    <div class="d-flex align-items-center gap-3 mt-5 fw-bold">
+                        <i class="bi bi-shield-check"></i> <span>Safety-First Cabin Check</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Client Success Stories (Video Grid) -->
+    <section class="py-8 section">
+        <div class="container">
+            <div class="text-center mb-5 animate-on-scroll">
+                <h2 class="display-5 fw-bold mb-3">Real Stories from Licensed Graduates</h2>
+                <p class="text-gray lead">Hear how DriveWise transformed their family life.</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4 animate-on-scroll">
+                    <div class="position-relative rounded-5 overflow-hidden shadow-lg group component"
+                        style="height: 400px;">
+                        <img src="assets/images/testimonial_driver_1.png" alt="Licensed Teen Driver"
+                            class="h-100 w-100 object-fit-cover transition-all" style="filter: brightness(0.8);">
+                        <div class="position-absolute top-50 start-50 translate-middle">
+                            <button
+                                class="btn btn-white rounded-circle shadow-lg d-flex align-items-center justify-content-center"
+                                style="width: 70px; height: 70px;">
+                                <i class="bi bi-play-fill fs-2"></i>
+                            </button>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 p-4 text-white w-100"
+                            style="background: linear-gradient(transparent, rgba(0,0,0,0.7));">
+                            <h5 class="mb-0">"Life changing"</h5>
+                            <p class="small mb-0">The Miller Family</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 animate-on-scroll" style="animation-delay: 0.1s;">
+                    <div class="position-relative rounded-5 overflow-hidden shadow-lg group component"
+                        style="height: 400px;">
+                        <img src="assets/images/testimonial_driver_2.png" alt="Student Driving with Parent"
+                            class="h-100 w-100 object-fit-cover transition-all" style="filter: brightness(0.8);">
+                        <div class="position-absolute top-50 start-50 translate-middle">
+                            <button
+                                class="btn btn-white rounded-circle shadow-lg d-flex align-items-center justify-content-center"
+                                style="width: 70px; height: 70px;">
+                                <i class="bi bi-play-fill fs-2"></i>
+                            </button>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 p-4 text-white w-100"
+                            style="background: linear-gradient(transparent, rgba(0,0,0,0.7));">
+                            <h5 class="mb-0">"Finally licensed!"</h5>
+                            <p class="small mb-0">Sarah & Leo</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 animate-on-scroll" style="animation-delay: 0.2s;">
+                    <div class="position-relative rounded-5 overflow-hidden shadow-lg group component"
+                        style="height: 400px;">
+                        <img src="assets/images/testimonial_driver_2.png" alt="Student Driving with Parent"
+                            class="h-100 w-100 object-fit-cover transition-all" style="filter: brightness(0.8);">
+                        <div class="position-absolute top-50 start-50 translate-middle">
+                            <button
+                                class="btn btn-white rounded-circle shadow-lg d-flex align-items-center justify-content-center"
+                                style="width: 70px; height: 70px;">
+                                <i class="bi bi-play-fill fs-2"></i>
+                            </button>
+                        </div>
+                        <div class="position-absolute bottom-0 start-0 p-4 text-white w-100"
+                            style="background: linear-gradient(transparent, rgba(0,0,0,0.7));">
+                            <h5 class="mb-0">"Gentle but effective"</h5>
+                            <p class="small mb-0">The Davidsons</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Family Road Confidence Quiz (Engagement Section) -->
+    <section class="container py-8 section-dark">
+        <div class="quiz-cta animate-on-scroll">
+            <span class="badge bg-white-50 text-white rounded-pill px-3 py-2 mb-4">Quick Diagnostic</span>
+            <h2 class="display-5 fw-bold mb-4">Not sure where to start?</h2>
+            <p class="lead mb-5 text-white-50">Take our 2-minute driving assessment and find the perfect package for
+                your
+                family's unique situation.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3 position-relative z-1">
+                <button class="btn btn-light btn-lg rounded-pill px-5">Start Free Quiz</button>
+                <button class="btn btn-outline-light btn-lg rounded-pill px-5">Chat with an Expert</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="mt-5">
+        <div class="container animate-on-scroll">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a class="navbar-brand mb-3 d-inline-flex align-items-center gap-2" href="#">
+                        <img src="assets/images/logo.svg" alt="DriveWise Logo" style="height: 32px; width: auto; object-fit: contain;">
+                        <span>DriveWise</span>
+                    </a>
+                    <p class="text-gray pe-lg-5">Empowering learners with patient and safe driving instruction. Because
+                        every driver deserves confidence.</p>
+                    <div class="social-links d-flex gap-3 mt-4">
+                        <a href="#" class="fs-4 text-primary social-link"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="fs-4 text-primary social-link"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="fs-4 text-primary social-link"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="mb-4 fw-bold">Company</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
+                        <li class="mb-2"><a href="services.html" class="footer-link">Services</a></li>
+                        <li class="mb-2"><a href="about.html" class="footer-link">About Us</a></li>
+                        <li class="mb-2"><a href="blog.html" class="footer-link">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2">
+                    <h5 class="mb-4 fw-bold">Support</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li class="mb-2"><a href="pricing.html" class="footer-link">Pricing</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="#" class="footer-link">Terms</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4">
+                    <h5 class="mb-4 fw-bold">Newsletter</h5>
+                    <p class="text-gray mb-4">Get driving tips and safety updates delivered weekly.</p>
+                    <form action="#" class="newsletter-form position-relative">
+                        <input type="email" class="form-control rounded-pill py-3 px-4 border-0 shadow-sm"
+                            placeholder="Your email address" required>
+                        <button type="submit"
+                            class="btn btn-primary position-absolute top-50 end-0 translate-middle-y me-2 px-4 rounded-pill">Join</button>
+                    </form>
+                </div>
+            </div>
+            <hr class="my-5 opacity-10">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="text-gray mb-0">&copy; 2026 DriveWise. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <div id="back-to-top" class="d-inline-block text-primary fs-5" style="cursor: pointer;">
+                        Back to top <i class="bi bi-arrow-up-circle-fill ms-2"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
