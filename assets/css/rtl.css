@@ -62,19 +62,19 @@
         left: 0 !important;
     }
 
-    [dir="rtl"] .navbar .offcanvas-body .navbar-nav > .nav-item > .nav-link[href="dashboard.html"] {
-        right: auto !important;
-        left: 86px !important;
-    }
-
     [dir="rtl"] .navbar .offcanvas-body .navbar-nav > .nav-item > .nav-link#theme-toggle {
         right: auto !important;
-        left: 148px !important;
+        left: 110px !important;
     }
 
     [dir="rtl"] .navbar .offcanvas-body .navbar-nav > .nav-item > .nav-link#rtl-toggle {
         right: auto !important;
-        left: 196px !important;
+        left: 155px !important;
+    }
+
+    [dir="rtl"] .navbar .offcanvas-body .navbar-nav > .nav-item > .nav-link[href="dashboard.html"] {
+        right: auto !important;
+        left: 215px !important;
     }
 
     /* With register button */
@@ -85,22 +85,22 @@
 
     [dir="rtl"] .navbar .offcanvas-body .navbar-nav:has(> .nav-item > .nav-link[href="register.html"]) > .nav-item > .nav-link[href="login.html"] {
         right: auto !important;
-        left: 86px !important;
-    }
-
-    [dir="rtl"] .navbar .offcanvas-body .navbar-nav:has(> .nav-item > .nav-link[href="register.html"]) > .nav-item > .nav-link[href="dashboard.html"] {
-        right: auto !important;
-        left: 172px !important;
+        left: 110px !important;
     }
 
     [dir="rtl"] .navbar .offcanvas-body .navbar-nav:has(> .nav-item > .nav-link[href="register.html"]) > .nav-item > .nav-link#theme-toggle {
         right: auto !important;
-        left: 234px !important;
+        left: 220px !important;
     }
 
     [dir="rtl"] .navbar .offcanvas-body .navbar-nav:has(> .nav-item > .nav-link[href="register.html"]) > .nav-item > .nav-link#rtl-toggle {
         right: auto !important;
-        left: 282px !important;
+        left: 265px !important;
+    }
+
+    [dir="rtl"] .navbar .offcanvas-body .navbar-nav:has(> .nav-item > .nav-link[href="register.html"]) > .nav-item > .nav-link[href="dashboard.html"] {
+        right: auto !important;
+        left: 325px !important;
     }
 }
 
