@@ -22,7 +22,8 @@ const initTheme = () => {
     document.documentElement.setAttribute('data-theme', currentTheme);
     updateToggleIcon(themeToggle, currentTheme);
 
-    themeToggle.addEventListener('click', () => {
+    themeToggle.addEventListener('click', (e) => {
+        e.preventDefault();
         const theme = document.documentElement.getAttribute('data-theme');
         const newTheme = theme === 'light' ? 'dark' : 'light';
         document.documentElement.setAttribute('data-theme', newTheme);
