@@ -3687,10 +3687,14 @@ footer .logo span {
 footer .navbar-brand img,
 footer .brand-name img,
 footer .logo img {
-    filter: brightness(0) saturate(100%) invert(73%) sepia(87%) saturate(1478%) hue-rotate(345deg) brightness(103%) contrast(101%);
-    max-height: 45px;
+    filter: none !important;
+    max-height: 68px !important;
+    height: 58px;
     width: auto;
-    margin-right: 8px;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
 }
 
 [data-theme="dark"] footer .navbar-brand,
@@ -3720,7 +3724,11 @@ footer .logo img {
 [data-theme="dark"] footer .navbar-brand img,
 [data-theme="dark"] footer .brand-name img,
 [data-theme="dark"] footer .logo img {
-    filter: brightness(0) saturate(100%) invert(73%) sepia(87%) saturate(1478%) hue-rotate(345deg) brightness(103%) contrast(101%);
+    filter: none !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
 }
 
 /* Footer hover effects */
@@ -3899,3 +3907,59 @@ body.auth-page .auth-card .remember-forgot-row {
     color: #FFFFFF !important;
     background-color: rgba(142, 122, 181, 0.45) !important;
 }
+
+/* ==========================================================================
+   Custom Brand Logo (logo1.png) Styling - Prominent Sizing matching User Reference
+   ========================================================================== */
+.site-logo-img,
+.footer-logo-img,
+.navbar-brand img,
+footer .navbar-brand img,
+footer .brand-name img,
+footer .logo img,
+html[data-theme="dark"] .site-logo-img,
+html[data-theme="dark"] .footer-logo-img,
+html[data-theme="dark"] footer .navbar-brand img,
+html[data-theme="dark"] footer .logo img,
+[data-theme="dark"] .site-logo-img,
+[data-theme="dark"] .footer-logo-img,
+[data-theme="dark"] footer .navbar-brand img,
+[data-theme="dark"] footer .logo img {
+    height: 58px !important;
+    max-height: 68px !important;
+    width: auto !important;
+    max-width: 380px !important;
+    object-fit: contain !important;
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    box-shadow: none !important;
+    filter: none !important;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    display: inline-block !important;
+    vertical-align: middle !important;
+}
+
+.site-logo-img:hover,
+.footer-logo-img:hover,
+.navbar-brand img:hover,
+footer .navbar-brand img:hover,
+[data-theme="dark"] .site-logo-img:hover,
+[data-theme="dark"] footer .navbar-brand img:hover {
+    transform: scale(1.03) !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+@media (max-width: 767.98px) {
+    .site-logo-img,
+    .footer-logo-img,
+    .navbar-brand img,
+    footer .navbar-brand img {
+        height: 44px !important;
+        max-height: 48px !important;
+        max-width: 280px !important;
+    }
+}
+
