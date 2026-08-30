@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
         rel="stylesheet">
     <!-- Bootstrap & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -82,17 +82,21 @@
         </div>
     </nav>
 
-    <!-- Page Title -->
-    <header class="page-hero py-10 mt-5 bg-white text-dark text-center">
-        <div class="container animate-on-scroll">
-            <h1 class="display-3 fw-bold mb-4">Empowering Learners with Safe Driving Skills</h1>
-            <p class="lead text-gray max-w-600 mx-auto mb-0">Discover the perfect driving lessons for your requirements.
-            </p>
+    <!-- Page Title / Hero -->
+    <header class="page-hero-banner hero-services" id="services-hero">
+        <div class="container animate-on-scroll text-center py-4">
+            <span class="badge bg-primary text-white rounded-pill px-3 py-2 mb-3 fw-medium">Our Driving Services</span>
+            <h1 class="display-3 fw-semibold mb-4 text-white">Empowering Learners with Safe Driving Skills</h1>
+            <p class="lead text-white max-w-700 mx-auto mb-4">Discover tailored, structured driving packages designed for complete beginners, nervous drivers, and road-test candidates.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-3">
+                <a href="#services-grid" class="btn btn-primary rounded-pill px-5 py-3">Explore Courses <i class="bi bi-arrow-down ms-1"></i></a>
+                <a href="contact.html" class="btn btn-outline-light rounded-pill px-5 py-3">Book Consultation</a>
+            </div>
         </div>
     </header>
 
     <!-- Services Grid -->
-    <section class="py-5">
+    <section class="py-5" id="services-grid">
         <div class="container">
             <div class="row g-4 row-cols-1 row-cols-md-2 row-cols-lg-3">
                 <!-- 01 Beginner Driving Course -->
@@ -225,7 +229,7 @@
         <div class="container">
             <div class="text-center mb-5 animate-on-scroll">
                 <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-3">Our Process</span>
-                <h2 class="display-5 fw-bold">Your Journey to Restful Nights</h2>
+                <h2 class="display-5 fw-semibold">Your Journey to Restful Nights</h2>
                 <p class="text-gray lead">Four simple steps to transform your family's safe driving.</p>
             </div>
 
@@ -243,7 +247,7 @@
                             <div class="mb-4 d-flex align-items-center justify-content-center" style="height: 100px;">
                                 <i class="bi bi-telephone fs-1 text-warning"></i>
                             </div>
-                            <h5 class="fw-bold">Free Discovery Call</h5>
+                            <h5 class="fw-semibold">Free Discovery Call</h5>
                             <p class="text-gray small mb-0">Book a 15-minute call to see if we're a good fit for your
                                 family.</p>
                         </div>
@@ -253,7 +257,7 @@
                             <div class="mb-4 d-flex align-items-center justify-content-center" style="height: 100px;">
                                 <i class="bi bi-clipboard2-pulse fs-1 text-tertiary"></i>
                             </div>
-                            <h5 class="fw-bold">Assessment</h5>
+                            <h5 class="fw-semibold">Assessment</h5>
                             <p class="text-gray small mb-0">Fill out a detailed questionnaire about your driving history
                                 and learning goals.
                             </p>
@@ -264,7 +268,7 @@
                             <div class="mb-4 d-flex align-items-center justify-content-center" style="height: 100px;">
                                 <i class="bi bi-chat-left-text fs-1 text-primary"></i>
                             </div>
-                            <h5 class="fw-bold">Consultation</h5>
+                            <h5 class="fw-semibold">Consultation</h5>
                             <p class="text-gray small mb-0">A 60-minute virtual session to walk through your plan.</p>
                         </div>
                     </div>
@@ -273,7 +277,7 @@
                             <div class="mb-4 d-flex align-items-center justify-content-center" style="height: 100px;">
                                 <i class="bi bi-balloon-heart fs-1 text-success"></i>
                             </div>
-                            <h5 class="fw-bold">Follow-Up Support</h5>
+                            <h5 class="fw-semibold">Follow-Up Support</h5>
                             <p class="text-gray small mb-0">Two weeks of personalized coaching as you implement.</p>
                         </div>
                     </div>
@@ -286,7 +290,7 @@
     <section class="py-8 reassurance-bg">
         <div class="container">
             <div class="text-center mb-5 animate-on-scroll">
-                <h2 class="display-5 fw-bold mb-3">Expert-Favorite Driving Gear & Checklists</h2>
+                <h2 class="display-5 fw-semibold mb-3">Expert-Favorite Driving Gear & Checklists</h2>
                 <p class="text-gray lead">Curated tools and checklists we recommend for safe driving.</p>
             </div>
 
@@ -297,7 +301,7 @@
                             <i class="bi bi-volume-up fs-1 text-success" style="font-size: 2.5rem;"></i>
                         </div>
                         <div>
-                            <h4 class="fw-bold mb-2 text-success">Adaptive Soundscapes</h4>
+                            <h4 class="fw-semibold mb-2 text-success">Adaptive Soundscapes</h4>
                             <p class="text-gray mb-0">Continuous white noise calibrated to mask household disruption
                                 without over-stimulating.</p>
                         </div>
@@ -307,16 +311,16 @@
                     <div
                         class="essential-card ripple-hover text-center d-flex flex-column justify-content-center bg-warning-subtle">
                         <i class="bi bi-brightness-high fs-1 text-warning mb-3"></i>
-                        <h4 class="fw-bold mb-2 text-warning">Optimal Lighting</h4>
-                        <p class="text-gray small mb-0">The 10/10 darkness rule for melatonin production.</p>
+                        <h4 class="fw-semibold mb-2 text-warning">Optimal Road Visibility</h4>
+                        <p class="text-gray small mb-0">Clear mirror angles and unobstructed windshield view.</p>
                     </div>
                 </div>
                 <div class="col-lg-5 animate-on-scroll" style="animation-delay: 0.2s;">
                     <div
                         class="essential-card ripple-hover text-center d-flex flex-column justify-content-center bg-danger-subtle">
                         <i class="bi bi-thermometer-half fs-1 text-danger mb-3"></i>
-                        <h4 class="fw-bold mb-2 text-danger">Ideal Temperature</h4>
-                        <p class="text-gray small mb-0">Keeping the nursery between 68-72°F (20-22°C).</p>
+                        <h4 class="fw-semibold mb-2 text-danger">Ideal Cabin Climate</h4>
+                        <p class="text-gray small mb-0">Keeping the vehicle cabin at a comfortable 68-72°F for driver alertness.</p>
                     </div>
                 </div>
                 <div class="col-lg-7 animate-on-scroll" style="animation-delay: 0.3s;">
@@ -326,7 +330,7 @@
                             <i class="bi bi-shield-check fs-1 text-tertiary"></i>
                         </div>
                         <div>
-                            <h4 class="fw-bold mb-2" style="color: var(--tertiary-color);">Vehicle Safety Checklist</h4>
+                            <h4 class="fw-semibold mb-2" style="color: var(--tertiary-color);">Vehicle Safety Checklist</h4>
                             <p class="text-gray mb-0">The critical checks of safe driving: Mirrors, Seatbelt, Speed. Our
                                 top
                                 priority.</p>
@@ -341,14 +345,14 @@
     <section class="py-8 bg-white">
         <div class="container">
             <div class="text-center mb-5 animate-on-scroll">
-                <h2 class="display-5 fw-bold">Compare Support Levels</h2>
+                <h2 class="display-5 fw-semibold">Compare Support Levels</h2>
                 <p class="text-gray lead">Choose the depth of guidance that's right for you.</p>
             </div>
 
             <div class="compare-grid animate-on-scroll">
                 <div class="row g-0">
                     <div class="col-md-4 compare-col">
-                        <h4 class="fw-bold mb-4">Basic Guidance</h4>
+                        <h4 class="fw-semibold mb-4">Basic Guidance</h4>
                         <ul class="list-unstyled text-start mb-5">
                             <li class="mb-3"><i class="bi bi-check-circle text-primary me-2"></i> Initial Assessment
                             </li>
@@ -362,7 +366,7 @@
                     </div>
                     <div class="col-md-4 compare-col popular">
                         <div class="badge bg-primary rounded-pill px-3 py-1 mb-3">Most Popular</div>
-                        <h4 class="fw-bold mb-4">Professional Care</h4>
+                        <h4 class="fw-semibold mb-4">Professional Care</h4>
                         <ul class="list-unstyled text-start mb-5">
                             <li class="mb-3"><i class="bi bi-check-circle-fill text-primary me-2"></i> All Basic
                                 Features</li>
@@ -376,7 +380,7 @@
                         <a href="pricing.html" class="btn btn-primary rounded-pill px-4">Choose Prof</a>
                     </div>
                     <div class="col-md-4 compare-col">
-                        <h4 class="fw-bold mb-4">Elite Concierge</h4>
+                        <h4 class="fw-semibold mb-4">Elite Concierge</h4>
                         <ul class="list-unstyled text-start mb-5">
                             <li class="mb-3"><i class="bi bi-check-circle text-primary me-2"></i> All Prof Features</li>
                             <li class="mb-3"><i class="bi bi-check-circle text-primary me-2"></i> 90-Min In-depth Call
@@ -411,7 +415,7 @@
                     </div>
                 </div>
                 <div class="col-lg-2">
-                    <h5 class="mb-4 fw-bold">Company</h5>
+                    <h5 class="mb-4 fw-semibold">Company</h5>
                     <ul class="list-unstyled">
                         <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
                         <li class="mb-2"><a href="services.html" class="footer-link">Services</a></li>
@@ -420,7 +424,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-2">
-                    <h5 class="mb-4 fw-bold">Support</h5>
+                    <h5 class="mb-4 fw-semibold">Support</h5>
                     <ul class="list-unstyled">
                         <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
                         <li class="mb-2"><a href="pricing.html" class="footer-link">Pricing</a></li>
@@ -429,7 +433,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-4">
-                    <h5 class="mb-4 fw-bold">Newsletter</h5>
+                    <h5 class="mb-4 fw-semibold">Newsletter</h5>
                     <p class="text-gray mb-4">Get driving tips and safety updates delivered weekly.</p>
                     <form action="#" class="newsletter-form position-relative">
                         <input type="email" class="form-control rounded-pill py-3 px-4 border-0 shadow-sm"

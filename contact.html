@@ -11,7 +11,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600&display=swap"
         rel="stylesheet">
     <!-- Bootstrap & Icons -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -82,12 +82,12 @@
         </div>
     </nav>
 
-    <!-- Page Title -->
-    <header class="page-hero py-10 mt-5 bg-white text-dark text-center">
-        <div class="container animate-on-scroll">
-            <h1 class="display-4 fw-bold mb-4">Book Your Driving Lesson</h1>
-            <p class="lead text-gray mb-0 max-w-600 mx-auto">Have a quick question or ready to jump in? We're here to
-                help.</p>
+    <!-- Page Title / Hero Banner -->
+    <header class="page-hero-banner hero-contact" id="contact-hero">
+        <div class="container animate-on-scroll text-center py-4">
+            <span class="badge bg-primary text-white rounded-pill px-3 py-2 mb-3 fw-medium">Get In Touch</span>
+            <h1 class="display-3 fw-semibold mb-4 text-white">Book Your Driving Lesson</h1>
+            <p class="lead text-white max-w-700 mx-auto mb-0">Ready to start driving or have a question about our courses? Get in touch with our certified instructor team today.</p>
         </div>
     </header>
 
@@ -101,7 +101,7 @@
                         class="card p-5 border-0 shadow-2xl rounded-5 bg-primary text-dark h-100 position-relative overflow-hidden">
 
 
-                        <h2 class="mb-5 h3 fw-bold">Quick Contact Info</h2>
+                        <h2 class="mb-5 h3 fw-semibold">Quick Contact Info</h2>
 
                         <div class="d-flex align-items-center gap-4 mb-4">
                             <div class="fs-4 bg-white text-primary p-3 rounded-circle d-flex align-items-center justify-content-center shadow-sm"
@@ -109,8 +109,8 @@
                                 <i class="bi bi-envelope-check"></i>
                             </div>
                             <div>
-                                <h6 class="mb-1 fw-bold">Email Us</h6>
-                                <p class="mb-0 small text-dark fw-bold">hello@drivewisebook.com</p>
+                                <h6 class="mb-1 fw-semibold">Email Us</h6>
+                                <p class="mb-0 small text-dark fw-medium">hello@drivewisebook.com</p>
                             </div>
                         </div>
 
@@ -120,8 +120,8 @@
                                 <i class="bi bi-whatsapp"></i>
                             </div>
                             <div>
-                                <h6 class="mb-1 fw-bold">WhatsApp</h6>
-                                <p class="mb-0 small text-dark fw-bold">+1 (555) 123-4567</p>
+                                <h6 class="mb-1 fw-semibold">WhatsApp</h6>
+                                <p class="mb-0 small text-dark fw-medium">+1 (555) 123-4567</p>
                             </div>
                         </div>
 
@@ -131,24 +131,24 @@
                                 <i class="bi bi-geo-alt-fill"></i>
                             </div>
                             <div>
-                                <h6 class="mb-1 fw-bold">Main Office</h6>
-                                <p class="mb-0 small text-dark fw-bold">123 Serenity Blvd, Cloud City</p>
+                                <h6 class="mb-1 fw-semibold">Main Office</h6>
+                                <p class="mb-0 small text-dark fw-medium">123 Serenity Blvd, Cloud City</p>
                             </div>
                         </div>
 
                         <hr class="opacity-20 my-5">
 
                         <div class="office-hours mb-5">
-                            <h6 class="fw-bold mb-3 d-flex align-items-center gap-2">
+                            <h6 class="fw-semibold mb-3 d-flex align-items-center gap-2">
                                 <i class="bi bi-clock-history"></i> Support Hours
                             </h6>
                             <div class="small d-flex justify-content-between mb-2">
-                                <span class="text-dark fw-bold">Mon - Fri:</span>
-                                <span class="fw-bold">9:00 AM - 6:00 PM</span>
+                                <span class="text-dark fw-medium">Mon - Fri:</span>
+                                <span class="fw-medium">9:00 AM - 6:00 PM</span>
                             </div>
                             <div class="small d-flex justify-content-between">
-                                <span class="text-dark fw-bold">Sat - Sun:</span>
-                                <span class="fw-bold">Emergency Only</span>
+                                <span class="text-dark fw-medium">Sat - Sun:</span>
+                                <span class="fw-medium">Emergency Only</span>
                             </div>
                         </div>
 
@@ -169,41 +169,41 @@
                 <!-- Contact Form -->
                 <div class="col-lg-7 animate-on-scroll">
                     <div class="card p-5 border-0 shadow-sm rounded-4 bg-white">
-                        <h2 class="mb-4 h3 text-center">Send us a Message</h2>
+                        <h2 class="mb-4 h3 text-center fw-semibold">Send us a Message</h2>
                         <form action="#" method="POST" class="needs-validation" novalidate>
                             <div class="row g-4">
                                 <div class="col-sm-6">
-                                    <label class="form-label fw-bold">First Name</label>
+                                    <label class="form-label fw-medium">First Name</label>
                                     <input type="text" name="first_name"
-                                        class="form-control rounded-pill p-3 px-4 bg-light border-0 shadow-none"
+                                        class="form-control rounded-pill p-3 px-4 bg-light shadow-none"
                                         placeholder="First Name" required>
                                 </div>
                                 <div class="col-sm-6">
-                                    <label class="form-label fw-bold">Last Name</label>
+                                    <label class="form-label fw-medium">Last Name</label>
                                     <input type="text" name="last_name"
-                                        class="form-control rounded-pill p-3 px-4 bg-light border-0 shadow-none"
+                                        class="form-control rounded-pill p-3 px-4 bg-light shadow-none"
                                         placeholder="Last Name" required>
                                 </div>
                                 <div class="col-12">
-                                    <label class="form-label fw-bold">Email Address</label>
+                                    <label class="form-label fw-medium">Email Address</label>
                                     <input type="email" name="email"
-                                        class="form-control rounded-pill p-3 px-4 bg-light border-0 shadow-none"
+                                        class="form-control rounded-pill p-3 px-4 bg-light shadow-none"
                                         placeholder="Email@example.com" required>
                                 </div>
                                 <div class="col-12">
-                                    <label class="form-label fw-bold">Service of Interest</label>
+                                    <label class="form-label fw-medium">Service of Interest</label>
                                     <select name="service"
-                                        class="form-select rounded-pill p-3 px-4 bg-light border-0 shadow-none">
+                                        class="form-select rounded-pill p-3 px-4 bg-light shadow-none">
                                         <option value="general">General Inquiry</option>
-                                        <option value="newborn">Beginner Driving Course</option>
-                                        <option value="toddler">Toddler Strategies</option>
+                                        <option value="beginner">Beginner Driving Course</option>
+                                        <option value="defensive">Defensive Driving Course</option>
                                         <option value="custom">Custom Driving Course</option>
                                     </select>
                                 </div>
                                 <div class="col-12">
-                                    <label class="form-label fw-bold">Your Message</label>
+                                    <label class="form-label fw-medium">Your Message</label>
                                     <textarea name="message" rows="5"
-                                        class="form-control rounded-4 p-3 px-4 bg-light border-0 shadow-none"
+                                        class="form-control rounded-4 p-3 px-4 bg-light shadow-none"
                                         placeholder="How can we help you today?" required></textarea>
                                 </div>
                                 <div class="col-12 mt-4">
@@ -228,10 +228,10 @@
                         <div class="d-flex align-items-center gap-3 mb-4">
                             <span class="d-inline-block bg-success rounded-circle"
                                 style="width: 12px; height: 12px;"></span>
-                            <span class="text-success fw-bold text-uppercase small">Next Available Consultation:
+                            <span class="text-success fw-medium text-uppercase small">Next Available Consultation:
                                 Tomorrow, 10:00 AM</span>
                         </div>
-                        <h2 class="display-5 fw-bold mb-3">Our 24-Hour Response Guarantee</h2>
+                        <h2 class="display-5 fw-semibold mb-3">Our 24-Hour Response Guarantee</h2>
                         <p class="text-gray lead mb-0">We know how important your scheduling is. That's why we guarantee
                             a confirmed driving slot within 24 hours.</p>
                     </div>
@@ -280,7 +280,7 @@
                     </div>
                 </div>
                 <div class="col-lg-2">
-                    <h5 class="mb-4 fw-bold">Company</h5>
+                    <h5 class="mb-4 fw-semibold">Company</h5>
                     <ul class="list-unstyled">
                         <li class="mb-2"><a href="index.html" class="footer-link">Home</a></li>
                         <li class="mb-2"><a href="services.html" class="footer-link">Services</a></li>
@@ -289,7 +289,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-2">
-                    <h5 class="mb-4 fw-bold">Support</h5>
+                    <h5 class="mb-4 fw-semibold">Support</h5>
                     <ul class="list-unstyled">
                         <li class="mb-2"><a href="contact.html" class="footer-link">Contact</a></li>
                         <li class="mb-2"><a href="pricing.html" class="footer-link">Pricing</a></li>
@@ -298,7 +298,7 @@
                     </ul>
                 </div>
                 <div class="col-lg-4">
-                    <h5 class="mb-4 fw-bold">Newsletter</h5>
+                    <h5 class="mb-4 fw-semibold">Newsletter</h5>
                     <p class="text-gray mb-4">Get driving tips and safety updates delivered weekly.</p>
                     <form action="#" class="newsletter-form position-relative">
                         <input type="email" class="form-control rounded-pill py-3 px-4 border-0 shadow-sm"
